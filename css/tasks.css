@@ -1,0 +1,40 @@
+#task-container { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
+.os-window { position: absolute; background: #f0f0f0; border: 1px solid #999; box-shadow: 2px 4px 15px rgba(0,0,0,0.3); pointer-events: auto; color: #333; display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+.window-header { background: #fff; padding: 8px 12px; border-bottom: 1px solid #ccc; font-weight: bold; font-size: 14px; user-select: none; }
+.os-dialog { width: 300px; }
+.dialog-body { padding: 20px; font-size: 14px; }
+.dialog-btn-container { padding: 10px; background: #e9e9e9; text-align: right; }
+#dialog-ok { padding: 6px 16px; cursor: pointer; }
+.drag-file, .drag-trash { position: absolute; pointer-events: auto; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100px; height: 80px; color: #d1d0c5; font-size: 12px; border-radius: 5px; text-align: center; transition: all 0.15s ease-out; }
+.drag-file { cursor: grab; background-color: rgba(255,255,255,0.1); }
+.drag-file { 
+  cursor: grab; 
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white; 
+  border: 1px solid #ccc;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+.drag-file:active { 
+  cursor: grabbing; 
+  transition: none; 
+  box-shadow: 4px 4px 10px rgba(0,0,0,0.3);
+}
+.drag-trash { 
+  border: 2px dashed #ff8182; 
+  background-color: rgba(255, 129, 130, 0.1); 
+  color: #ff8182; 
+}
+.drag-trash { border: 2px dashed #646669; background-color: rgba(0,0,0,0.2); }
+.drag-file .icon, .drag-trash .icon { font-size: 32px; margin-bottom: 5px; }
+.drag-trash.ready-to-drop { border-color: #e2b714; background-color: rgba(226, 183, 20, 0.3); transform: scale(1.15); box-shadow: 0 0 15px rgba(226, 183, 20, 0.5); color: #e2b714; }
+.scroll-task-window { top: 50%; left: 50%; transform: translate(-50%, -50%); width: 400px; height: 350px; }
+.file-list { flex: 1; overflow-y: auto; padding: 5px; background: #fff; outline: none;}
+.file-item { display: flex; justify-content: space-between; align-items: center; padding: 8px; border-bottom: 1px solid #f0f0f0; }
+.file-item:hover { background-color: #f5f9ff; }
+.file-info { display: flex; align-items: center; gap: 10px; }
+.delete-btn { background: #f0f0f0; border: 1px solid #ccc; border-radius: 4px; cursor: pointer; padding: 8px 30px; font-size: 1.2em; transition: background 0.2s, border-color 0.2s; }
+.delete-btn:hover { background: #ffebe9; border-color: #ff8182; }
+.file-item.target-item { background-color: #fff3cd; border-left: 5px solid #ffc107; font-weight: bold; }
+.file-item.target-item:hover { background-color: #ffeeba; }
+.target-item .file-icon { font-size: 1.2em; animation: pulse 0.8s infinite alternate; }
+@keyframes pulse { 0% { transform: scale(1); } 100% { transform: scale(1.3); } }

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RightMouse - Mouse Speed Test</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tasks.css">
+</head>
+<body>
+  <div id="flash-overlay"></div>
+
+  <div id="app">
+    <header id="top-menu">
+      <div class="logo" id="logo" style="cursor: pointer;" title="Click to reload">RightMouse</div>
+      
+      <div id="progress-container">
+        <span id="current-task-name" style="color: #e2b714; font-weight: bold; margin-right: 15px;">Ready</span>
+        <span style="color: #444;">|</span>
+        <span style="margin: 0 15px;">Task: <span id="progress-counter">0/0</span></span>
+        <span style="color: #444;">|</span>
+        <span style="margin-left: 15px; color: #ff5555;">Misclicks: <span id="misclick-counter">0</span></span>
+      </div>
+
+      <div class="settings">
+        <span>Rounds:</span>
+        <button class="round-btn" data-rounds="1">1</button>
+        <button class="round-btn active" data-rounds="5">5</button>
+        <button class="round-btn" data-rounds="10">10</button>
+        <button class="round-btn" data-rounds="30">30</button>
+      </div>
+    </header>
+
+    <div id="desktop">
+      <div class="start-container">
+        <button id="start-btn">Start Test</button>
+        <div class="window-size-highlight">
+          Window Area: <br><span class="window-size-text"></span>
+        </div>
+      </div>
+      <div id="task-container"></div>
+    </div>
+
+    <div id="result-screen" style="display: none;">
+      <h2>Test Complete!</h2>
+      <h3 id="result-rank">Rank: -</h3>
+      <div class="stats">
+        <p>Time: <span id="result-time">0.00</span> s</p>
+        <p>Accuracy: <span id="result-accuracy">100</span> %</p>
+        <p>Misclicks: <span id="result-misclicks">0</span></p>
+      </div>
+      
+      <div class="window-size-highlight" style="margin-top: 30px;">
+        Environment: <span class="window-size-text"></span>
+        Ver: 0.1
+      </div>
+
+      <button id="retry-btn">Retry (or press 'R')</button>
+    </div>
+  </div>
+  
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
