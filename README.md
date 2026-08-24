@@ -1,4 +1,8 @@
-RightMouse - Mouse Efficiency Test 🖱️💨
+# RightMouse - Mouse Efficiency Test 🖱️💨
+
+🚀 Play the Game
+
+[Play RightMouse Here!](https://enudenki.github.io/right-mouse/)
 
 I wanted to stop reaching for the mouse and do more of my work from the keyboard. So I built RightMouse to find out if that's actually faster.
 
@@ -29,10 +33,6 @@ Test your mouse efficiency across three core interactions: Clicking, Drag & Drop
 * 🎯 **Fair Distance Algorithm** - Dynamically calculates the next target position from your cursor's current location. This ensures the total mouse travel distance remains consistent for all players, eliminating RNG luck.
 * 🏆 **Rank System** - Grades your performance from C to SSS (Aimbot) based on realistic physical limits, Fitts's Law, and human reaction times.
 * ⚡ **Zero Dependencies** - Built entirely with Vanilla JavaScript (ES Modules), HTML, and CSS. Lightweight and blazing fast.
-
-## 🚀 Play the Game
-
-[Play RightMouse Here!](https://enudenki.github.io/right-mouse/)
 
 
 ## 🛠️ How to Run Locally
